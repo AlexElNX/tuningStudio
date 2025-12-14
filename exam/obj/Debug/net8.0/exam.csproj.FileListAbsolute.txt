@@ -1,0 +1,14 @@
+D:\Programming\C# Itstep\exam\exam\bin\Debug\net8.0\exam.exe
+D:\Programming\C# Itstep\exam\exam\bin\Debug\net8.0\exam.deps.json
+D:\Programming\C# Itstep\exam\exam\bin\Debug\net8.0\exam.runtimeconfig.json
+D:\Programming\C# Itstep\exam\exam\bin\Debug\net8.0\exam.dll
+D:\Programming\C# Itstep\exam\exam\bin\Debug\net8.0\exam.pdb
+D:\Programming\C# Itstep\exam\exam\obj\Debug\net8.0\exam.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\C# Itstep\exam\exam\obj\Debug\net8.0\exam.AssemblyInfoInputs.cache
+D:\Programming\C# Itstep\exam\exam\obj\Debug\net8.0\exam.AssemblyInfo.cs
+D:\Programming\C# Itstep\exam\exam\obj\Debug\net8.0\exam.csproj.CoreCompileInputs.cache
+D:\Programming\C# Itstep\exam\exam\obj\Debug\net8.0\exam.dll
+D:\Programming\C# Itstep\exam\exam\obj\Debug\net8.0\refint\exam.dll
+D:\Programming\C# Itstep\exam\exam\obj\Debug\net8.0\exam.pdb
+D:\Programming\C# Itstep\exam\exam\obj\Debug\net8.0\exam.genruntimeconfig.cache
+D:\Programming\C# Itstep\exam\exam\obj\Debug\net8.0\ref\exam.dll
